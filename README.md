@@ -1,10 +1,10 @@
 
 
-# Orchestrix
+# orchestration-prototype
 
 **Real-Time Multi-Agent LLM Orchestration and Evaluation System**
 
-Orchestrix is a containerized, local-first multi-agent system built with FastAPI, PostgreSQL, SQLModel, Server-Sent Events, and Ollama. It implements dynamic LLM-based routing, a shared-context inter-agent communication schema, structured tool failure handling, context budget enforcement, and a fully custom evaluation harness with a self-improving prompt loop.
+orchestration-prototype is a containerized, local-first multi-agent system built with FastAPI, PostgreSQL, SQLModel, Server-Sent Events, and Ollama. It implements dynamic LLM-based routing, a shared-context inter-agent communication schema, structured tool failure handling, context budget enforcement, and a fully custom evaluation harness with a self-improving prompt loop.
 
 ---
 
@@ -324,7 +324,7 @@ curl http://localhost:8000/health
 Expected response:
 
 ```json
-{ "status": "healthy", "project": "Orchestrix" }
+{ "status": "healthy", "project": "orchestration-prototype" }
 ```
 
 ---
@@ -367,8 +367,8 @@ All configuration is through environment variables. No credentials are hardcoded
 
 | Variable | Default | Description |
 |---|---|---|
-| `PROJECT_NAME` | `Orchestrix` | Project name in API responses |
-| `DATABASE_URL` | `postgresql://user:password@localhost:5432/orchestrix` | PostgreSQL connection string |
+| `PROJECT_NAME` | `orchestration-prototype` | Project name in API responses |
+| `DATABASE_URL` | `postgresql://user:password@localhost:5432/orchestration-prototype` | PostgreSQL connection string |
 | `LLM_MODEL` | `llama3` | Ollama model to use |
 | `OLLAMA_BASE_URL` | `http://localhost:11434` | Ollama HTTP endpoint |
 | `MAX_CONTEXT_TOKENS` | `4096` | Per-job token budget |
